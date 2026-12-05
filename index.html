@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2D Car Racing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🏎️ CAR RACING</h1>
+
+  <div class="score">
+    Score: <span id="score">0</span>
+    | Coins: <span id="coins">0</span>
+  </div>
+
+  <div class="game">
+    <canvas id="canvas" width="400" height="600"></canvas>
+
+    <div id="gameOver">
+      <h2>GAME OVER</h2>
+      <p>Your score: <span id="finalScore">0</span></p>
+      <button onclick="restartGame()">PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="left">◀</button>
+    <button id="right">▶</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
